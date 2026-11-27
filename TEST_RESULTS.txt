@@ -1,0 +1,34 @@
+MONICA NANKAMBA - 202503651 - ACTIVITY 7
+Local API verification: 26 November 2026 (Africa/Lusaka)
+
+Command: npm.cmd test
+Result: 16 tests passed, 0 failed. Process exit code 0.
+Node runtime exercised: 24.22.0.
+
+Verified with real HTTP requests and isolated temporary SQLite databases:
+- API guide identity, project name, actual base URL, routes and examples.
+- Database health and eight initial campus maintenance requests.
+- POST, GET, full PUT and DELETE, including generated and stable IDs.
+- Trimmed values, types, required fields, length limits and exact statuses.
+- Unicode compatibility and safe rejection of NUL/malformed Unicode.
+- Invalid IDs, missing records, unknown routes, malformed JSON and body limits.
+- Parameterized SQL and unique concurrent inserts.
+- Monica's allowed browser origin and PUT/DELETE preflight.
+- Persistence across HTTP/database close-and-reopen.
+- Health 503 and safe CRUD 500 responses after an actual database failure.
+- An intentionally empty saved database remains empty after reopen.
+- Actual standalone Node process shutdown/restart and retained saved data.
+- Occupied-port startup exits clearly without opening the database.
+
+All generated test databases and owned test servers/processes were cleaned up.
+The tests did not use another student's database or any live backend service.
+
+Public frontend read-only check:
+https://monica-nankamba.netlify.app/ and /about.html returned HTTP 200.
+Project: Campus Maintenance Requests. Student number: 202503651.
+The public data.js uses Electrical, Plumbing and Furniture categories.
+No frontend files or browser records were changed.
+
+Hosted backend verification: NOT YET RUN.
+Monica's separate public backend and persistent hosted database still need
+deployment. Follow README.txt, then test the actual assigned backend base URL.
